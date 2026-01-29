@@ -1,0 +1,30 @@
+{
+    "version": "2.0",
+    "country": "FR",
+    "contributions": [
+        {
+            "code": "CSG_CRDS",
+            "label": "CSG + CRDS non déductible",
+            "base": "gross_salary * 0.9825",
+            "rate_employee": 0.029,
+            "rate_employer": 0.0,
+            "category": "health"
+        },
+        {
+            "code": "URSSAF_MALADIE",
+            "label": "Sécurité Sociale - Maladie",
+            "base": "gross_salary",
+            "rate_employee": 0.0,
+            "rate_employer": 0.07,
+            "category": "health"
+        },
+        {
+            "code": "RETRAITE_PLAFONNEE",
+            "label": "Assurance Vieillesse Plafonnée",
+            "base": "min(gross_salary, PMSS)",
+            "rate_employee": 0.069,
+            "rate_employer": 0.0855,
+            "category": "retirement"
+        }
+    ]
+}
